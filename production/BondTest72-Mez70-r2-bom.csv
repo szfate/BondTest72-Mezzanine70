@@ -1,0 +1,8 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet","Part Number"
+"C1,C2","2","100n","","","","Capacitor_SMD:C_0201_0603Metric","","C76939"
+"D2","1","LED","","","","LED_SMD:LED_0603_1608Metric","","C51933292"
+"J1,J2","2","Conn_2Rows-41Pins_MountingPin","","","","df9:DF9-41S-1V",""," C21261705"
+"J3","1","Conn_02x35_Counter_Clockwise","","","","mezzanine:CONN-SMD_70P-P0.40_HC-PBB40C-70DS-0.4V-3.0-02","","C19089292"
+"R1,R2","2","1K","","","","Resistor_SMD:R_0201_0603Metric","","C138165"
+"R3","1","1K 0.1%","","","","Resistor_SMD:R_0402_1005Metric","","C852354"
+"U1","1","AT21CS01","","","","Package_TO_SOT_SMD:TSOT-23",""," C616192"

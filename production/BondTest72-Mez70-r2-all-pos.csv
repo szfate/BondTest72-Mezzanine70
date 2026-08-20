@@ -1,0 +1,11 @@
+Designator,Mid X,Mid Y,Rotation,Layer
+C1,34.1,1.2,180,bottom
+C2,34.9,8.9,180,bottom
+J1,25,35,180,bottom
+J2,25,5,180,bottom
+R1,34.9,10,180,bottom
+R2,39.2,7.6,-90,bottom
+R3,29.5,9.5,180,bottom
+U1,37.8,10.2,180,bottom
+D2,45,10,180,top
+J3,25,20,180,top

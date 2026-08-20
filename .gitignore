@@ -3,6 +3,7 @@
 ~*.lck
 *-backups/
 *.bak
+gerbers/
 
 # VS Code
 .history/

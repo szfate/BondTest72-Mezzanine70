@@ -8,7 +8,7 @@ Replaceable adapter board for the [BondTest72](../BondTest72) test fixture. It p
 
 | Parameter | Value |
 |-----------|-------|
-| Revision | r1 |
+| Revision | r2 |
 | Board size | 50 × 40 mm |
 | Layers | 2 (F.Cu / B.Cu) |
 | Thickness | 1.6 mm FR4 |
