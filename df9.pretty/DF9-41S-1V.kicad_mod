@@ -596,4 +596,15 @@
 		(uuid "ca6f380e-fe11-448f-bf07-32c1df9c7d69")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/df9.pretty/DF9-41S-1V.stp"
+		(offset
+			(xyz -25.952 -45.552 3.3)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

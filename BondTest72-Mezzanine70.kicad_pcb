@@ -2396,15 +2396,15 @@
 			(uuid "f4d85577-8768-4870-be0c-07e6a402c416")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_Mezzanine.3dshapes/70P-P0.40_HC-PBB40C-70DS-0.4V-3.0-02.step"
+		(model "${KIPRJMOD}/mezzanine.pretty/HC-PBB40C-70DS-0.4V-3.0-07.stp"
 			(offset
-				(xyz 0.35 0.1 0.8)
+				(xyz 6.885 0 0.05)
 			)
 			(scale
-				(xyz 0.000254 0.000254 0.000254)
+				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 90 0 90)
 			)
 		)
 	)
@@ -4837,6 +4837,17 @@
 			(uuid "d459c98e-bb35-44c3-96b0-eb3670509398")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/df9.pretty/DF9-41S-1V.stp"
+			(offset
+				(xyz -25.952 -45.552 3.3)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "B.Cu")
@@ -5768,6 +5779,17 @@
 			(uuid "55f7b47a-fc65-411e-bc9b-62d1c6bfd6a8")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/df9.pretty/DF9-41S-1V.stp"
+			(offset
+				(xyz -25.952 -45.552 3.3)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(gr_poly
 		(pts
